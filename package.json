@@ -1,0 +1,13 @@
+{
+  "name": "kartikeytable",
+  "private": true,
+  "scripts": {
+    "backend": "cd Backend/The-Kartikey-Table-backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "admin": "cd The-Kartikey-Table-adminpanel && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\" \"npm run admin\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
